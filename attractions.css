@@ -1,0 +1,277 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f1f1f1;
+  padding: 20px;
+  font-family: Arial;
+}
+
+/* Center website */
+.main {
+  max-width: 1000px;
+  margin: auto;
+}
+
+h1 {
+  font-size: 50px;
+  word-break: break-all;
+}
+
+.row {
+  margin: 8px -16px;
+}
+
+/* Add padding BETWEEN each column (if you want) */
+.row,
+.row > .column {
+  padding: 8px;
+}
+
+/* Create three equal columns that floats next to each other */
+.column {
+  float: left;
+  width: 33.33%;
+  display: none; /* Hide columns by default */
+}
+
+/* Clear floats after rows */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Content */
+.content {
+  background-color: white;
+  padding: 10px;
+}
+
+/* The "show" class is added to the filtered elements */
+.show {
+  display: block;
+}
+
+/* Style the buttons */
+.btn {
+  border: none;
+  outline: none;
+  padding: 12px 16px;
+  background-color: white;
+  cursor: pointer;
+}
+
+/* Add a grey background color on mouse-over */
+.btn:hover {
+  background-color: #ddd;
+}
+
+/* Add a dark background color to the active button */
+.btn.active {
+  background-color: #666;
+   color: white;
+}
+
+/* this style is for cards  */
+:root {
+  --gradient: linear-gradient(to left top, #DD2476 10%, #FF512F 90%) !important;
+}
+
+body {
+  background: #111 !important;
+}
+
+.card {
+  background: #222;
+  border: 1px solid #dd2476;
+  color: rgba(250, 250, 250, 0.8);
+  margin-bottom: 2rem;
+}
+
+.btn {
+  border: 5px solid;
+  border-image-slice: 1;
+  background: var(--gradient) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  border-image-source:  var(--gradient) !important; 
+  text-decoration: none;
+  transition: all .4s ease;
+}
+
+.btn:hover, .btn:focus {
+      background: var(--gradient) !important;
+  -webkit-background-clip: none !important;
+  -webkit-text-fill-color: #fff !important;
+  border: 5px solid #fff !important; 
+  box-shadow: #222 1px 0 10px;
+  text-decoration: underline;
+}
+
+/* style ende for cards */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+
+
+
+  this is my old html file for attraction
+<h2>Mekedela tour Photo Gallary</h2>
+<div id="myBtnContainer">
+  <button class="btn active" onclick="filterSelection('all')"> Show all</button>
+  <button class="btn" onclick="filterSelection('nature')"> Nature</button>
+  <button class="btn" onclick="filterSelection('cars')"> Churches</button>
+  <button class="btn" onclick="filterSelection('people')"> People</button>
+</div> 
+
+
+<div class="row">
+  <div class="column nature">
+    <div class="content">
+      <img src="./image/mountain.jpg" alt="Mountains" style="width:100%">
+      <h4>Mountains</h4>
+      <p>
+How to climb Ras Dashen - Ethiopia's highest peak - mountain ...The main mountainous area in the northern part of Ethiopia is the Simien Mountains, a UNESCO World Heritage site known for its dramatic plateaus, deep gorges, and towering pinnacles, including Ras Dejen, Ethiopia's highest peak. Located in the Amhara region, this part of the broader Ethiopian Highlands is a popular destination for trekkers and nature enthusiasts, home to endemic wildlife and unique geological formations. </p>
+    </div>
+  </div>
+  <div class="column nature">
+    <div class="content">
+      <img src="./image/chilada.jpg" alt="Lights" style="width:100%">
+      <h4>Gelada</h4>
+      <p>The gelada sometimes called the bleeding-heart monkey or the gelada baboon, is a species of Old World monkey found only in the Ethiopian Highlands, ...</p>
+    </div>
+  </div>
+  <div class="column nature">
+    <div class="content">
+      <img src="./image/ertala.jpg" alt="Nature" style="width:100%">
+      <h4>Ertala</h4>
+      <p>
+
+Erta Ale is a continuously active volcano and a prominent landmark in the Danakil Depression, located in the Afar region of Ethiopia, known for its nearly persistent lava lake and being a popular tourist attraction often called the "smoking mountain" or "Gateway to Hell". The volcano is part of the East African Rift system where the African and Arabian tectonic plates are pulling apart, a process that allows for the rising magma that feeds the lava lake.  </p>
+    </div>
+  </div>
+
+  <div class="column cars">
+    <div class="content">
+      <img src="./image/axum.jpg" alt="Car" style="width:100%">
+      <h4>Axum</h4>
+      <p>Axum (or Aksum) is an ancient city and archaeological site in northern Ethiopia, known for being the heart of the powerful Aksumite Kingdom that flourished from the 1st to the 7th centuries CE. The site is a UNESCO World Heritage Site featuring massive stelae, royal tombs, and churches, most notably the Church of Our Lady Mary of Zion, which is believed to house the Ark of the Covenant. </p>
+    </div>
+  </div>
+  <div class="column cars">
+    <div class="content">
+      <img src="./image/debre.jpg" alt="Car" style="width:100%">
+      <h4>Debre Libanose</h4>
+      <p>
+ Debre Libanos is an Ethiopian Orthodox Tewahedo monastery, lying northwest of Addis Ababa in the North Shewa Zone of the Oromia Region. It was founded in 1284 by Saint Tekle Haymanot as Debre Atsbo and was renamed as Debre Libanos in the 15th century. He prayed in a cave above the current monastery for 29 years.</p>
+  </div>
+   </div>
+  <div class="column cars">
+    <div class="content">
+      <img src="./image/lalibela.jpg" alt="Car" style="width:100%">
+      <h4>Lalibela</h4>
+      <p>The story of Lalibela revolves around the construction of 11 unique, monolithic churches in 12th-century Ethiopia by King Gebre Mesqel Lalibela of the Zagwe dynasty, who aimed to create a "New Jerusalem" and major Christian pilgrimage site after the Holy Land became inaccessible to Christians. These churches were carved directly from solid rock, with the Church of St. George being the most iconic, and they remain an active, sacred site for the Ethiopian Orthodox Tewahedo Church.  </p>
+    </div>
+  </div>
+
+  <div class="column people">
+    <div class="content">
+      <img src="./image/ama peo.jpg" alt="People" style="width:100%">
+      <h4>Amhara People</h4>
+      <p>The Amhara are a major ethnic group in Ethiopia, primarily inhabiting the Amhara Region of northern and central Ethiopia, where they speak the Semitic language Amharic. Historically, the Amhara people held significant political influence, originating the Solomonic dynasty and forming the basis of the country's long-standing imperial tradition. While many Amhara are followers of the Ethiopian Orthodox Tewahedo Church, there is also a significant Muslim population, as well as the historical community of Ethiopian Jews, the Beta Israel, who originated in the Amhara and Tigray regions. </p>
+    </div>
+  </div>
+
+    <div class="column people">
+    <div class="content">
+      <img src="./image/oor.jpg" alt="People" style="width:100%">
+      <h4>Oromo People</h4>
+           <p>
+The Oromo are the largest ethnic group in Ethiopia and the wider Horn of Africa, known for their unique Oromo language and traditional democratic Gadaa system of governance. Historically, they have faced periods of assimilation and marginalization but have maintained a strong cultural identity. Their land, Oromia, is the most populous region in Ethiopia. </p>
+    </div>
+  </div>
+  <div class="column people">
+    <div class="content">
+      <img src="./image/omo valley.jpg" alt="People" style="width:100%">
+      <h4>Omo Valley</h4>
+      <p>The Omo Valley is a remote cultural region in southwestern Ethiopia, home to diverse tribal groups like the Mursi, Hamer, and Karo, known for their unique customs, traditional dances, and body and lip art. The Omo River flows through the valley, supporting the agricultural practices of the tribes. Visitors can experience these cultures, though respectful interaction is crucial to avoid "human zoo" scenarios. The region is also significant as a site of early human fossil discoveries.</p>
+    </div>
+  </div>
+
+</div> */
+
+ 
